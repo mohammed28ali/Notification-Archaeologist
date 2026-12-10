@@ -23,5 +23,5 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "Notification Archaeologist"
-include(":app")
+include(":app", ":domain", ":data")
  
